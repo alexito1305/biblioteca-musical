@@ -1,0 +1,29 @@
+.form-style{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.boton {
+	  padding: 0.5rem 1.5rem;
+    background: #5a66a4;
+    color: white;
+    border-radius: 5px;
+    text-transform: uppercase;
+    box-shadow: 4px 4px 0 #00A8E8;
+    cursor: pointer;
+}
+
+.warning{
+    color: #bf1650;
+    font-size: 17px;
+    text-align: left;
+  }
+  
+  legend{
+    font-weight: 600;
+    color: black;
+    font-size: 15px;
+  }
