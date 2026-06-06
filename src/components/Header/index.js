@@ -1,10 +1,11 @@
 import React from 'react';
+import { HeaderStyles, HeaderTitle } from './headerStyles';
 
 const Header = ({appName}) => {
     return(
         <header>
-            <h1>{appName}</h1>
-            <p>Bienvenido a mi PlayList</p>
+            <HeaderStyles>{appName}</HeaderStyles>
+            <HeaderTitle>Bienvenido a mi PlayList</HeaderTitle>
         </header>
     )
 }

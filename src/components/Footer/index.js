@@ -1,18 +1,20 @@
 import React from 'react';
+import {FooterStyles, FooterNav, FooterLink, Separator, CopyrightContainer} from './footerStyles';
 
 const Footer = ({footerMsg}) => {
     return(
-        <footer>
-                <nav>
-                    <a href="https://www.facebook.com/">Facebook</a>
-                    <a href="https://www.instagram.com/">Instagram</a>
-                </nav>
-                <div>
+        <FooterStyles>
+                <FooterNav>
+                    <FooterLink href="https://www.facebook.com/">Facebook</FooterLink>
+                    <Separator>|</Separator>
+                    <FooterLink href="https://www.instagram.com/">Instagram</FooterLink>
+                </FooterNav>
+                <CopyrightContainer>
                     <small>
                        {footerMsg}
                     </small>
-                </div>
-        </footer> 
+                </CopyrightContainer>
+        </FooterStyles> 
     )
 }
 

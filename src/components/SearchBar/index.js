@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { SearchBarContainer, SearchBarInput, SearchBarButton } from './searchBarStyles';
 
 const SearchBar = ({ onSearchCallback }) => {
   const [value, setValue] = useState(''); // Estado local para el input
@@ -17,24 +18,20 @@ const SearchBar = ({ onSearchCallback }) => {
   };
 
   return (
-    <div style={{ textAlign: "center", margin: "20px 0" }}>    
+    <SearchBarContainer>    
       <form onSubmit={handleSubmit}>
-        <input
+        <SearchBarInput
           type="text"
           value={value}
           onChange={handleInputChange}
           placeholder='Busca un artista (ej: Gorillaz, Queen)...'
-          style={{ padding: "10px", width: "300px", marginRight: "10px", borderRadius: "5px", border: "1px solid #ccc",display:"block", margin: "0 auto 15px auto"}}
         />
-        
-        <button 
+        <SearchBarButton 
           type="submit" 
-          style={{ padding: "10px 20px", borderRadius: "5px", background: "#007bff", color: "white", border: "none", cursor: "pointer" }}
-        >
-          Buscar
-        </button>
+        >Buscar
+        </SearchBarButton>
       </form>
-    </div>
+    </SearchBarContainer>
   );
 };
 
